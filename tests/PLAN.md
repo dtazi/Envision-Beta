@@ -1,0 +1,5 @@
+# Evaluation plan (not yet run)
+Use consented or appropriately licensed datasets; keep source photos outside repo by default. Start with a rectangular room, irregular room, and conceptual remodeling case. Withhold measured reference plans during reconstruction. Compare topology, opening placement, wall alignment, dimensional error where scale exists, coverage, number of questions/corrections, and confidence calibration. Do not claim a percentage of accuracy without defining the denominator.
+Taste fixtures: duplicate pins; arches/plants confounding; two opposite tastes; one feature repeated but explicitly unwanted; inaccessible board; room-specific preference. Evaluate evidence attribution, false preferences, handling of contradictions, and review effort.
+Design checks: requirements satisfied, fixed features unchanged, door/circulation conflicts, 2D/3D consistency, branch preservation, render drift, usefulness to owner. Compare hosts and models on same evidence; record capabilities, cost, time and limitations. No default provider selected.
+Next: choose a real room and a board; run end to end, record results, revise methods. Tests are planned, not passed.
